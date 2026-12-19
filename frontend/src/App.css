@@ -1,0 +1,312 @@
+
+.app {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px 24px;
+}
+
+.header,
+.game-heading,
+.history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.header h1 {
+  font-size: 30px;
+  margin: 0;
+  color: #f8fafc;
+  letter-spacing: 0;
+}
+
+.subtitle,
+.game-heading p,
+.history-heading p {
+  color: #94a3b8;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.status {
+  background: #173b32;
+  color: #86efac;
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #4ade80;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.score-card,
+.game-card,
+.history-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+}
+
+.score-card {
+  padding: 20px;
+}
+
+.score-card p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.score-card h2 {
+  color: #f8fafc;
+  font-size: 30px;
+  margin: 10px 0 0;
+}
+
+.game-card,
+.history-card {
+  padding: 25px;
+  margin-bottom: 22px;
+}
+
+.game-heading h2,
+.history-heading h2 {
+  color: #f8fafc;
+  margin: 0;
+  font-size: 21px;
+}
+
+.algorithm-box {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.algorithm-box label {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.algorithm-box select {
+  background: #0f172a;
+  color: white;
+  border: 1px solid #475569;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.players {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 45px;
+  margin: 40px 0 25px;
+}
+
+.player-box {
+  width: 190px;
+  text-align: center;
+  background: #0f172a;
+  border: 1px solid #334155;
+  padding: 22px;
+  border-radius: 12px;
+}
+
+.player-icon {
+  font-size: 45px;
+}
+
+.player-box h3 {
+  color: #f8fafc;
+  margin: 10px 0;
+}
+
+.player-box p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.vs {
+  color: #a78bfa;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.countdown {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  color: #a78bfa;
+  margin: 20px 0;
+}
+
+.move-area {
+  text-align: center;
+  border-top: 1px solid #334155;
+  padding-top: 25px;
+}
+
+.move-area h3 {
+  color: #f8fafc;
+  margin-bottom: 18px;
+}
+
+.move-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.move-button {
+  width: 125px;
+  padding: 16px;
+  background: #334155;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  color: white;
+  font-size: 27px;
+}
+
+.move-button span {
+  display: block;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.move-button:hover,
+.move-button.selected {
+  border-color: #a78bfa;
+  background: #43356b;
+}
+
+.move-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.play-button {
+  display: block;
+  margin: 25px auto 0;
+  padding: 13px 35px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.play-button:hover {
+  background: #6d28d9;
+}
+
+.play-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.history-heading {
+  margin-bottom: 20px;
+}
+
+.reset-button {
+  padding: 9px 15px;
+  background: #334155;
+  color: white;
+  border: 1px solid #475569;
+  border-radius: 8px;
+}
+
+.empty-history {
+  color: #94a3b8;
+  text-align: center;
+  padding: 25px 5px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  color: #e2e8f0;
+  font-size: 14px;
+}
+
+th,
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #334155;
+}
+
+th {
+  color: #a78bfa;
+}
+
+footer {
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+  padding: 20px 0;
+}
+
+@media (max-width: 650px) {
+  .app {
+    padding: 22px 14px;
+  }
+
+  .header,
+  .game-heading,
+  .history-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .scoreboard {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .players {
+    gap: 12px;
+  }
+
+  .player-box {
+    width: 42%;
+    padding: 14px 8px;
+  }
+
+  .player-icon {
+    font-size: 35px;
+  }
+
+  .vs {
+    font-size: 18px;
+  }
+
+  .game-card,
+  .history-card {
+    padding: 18px;
+  }
+
+  .move-button {
+    width: 95px;
+  }
+}
