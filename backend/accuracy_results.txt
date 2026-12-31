@@ -16,3 +16,66 @@ water    |      90|       90| 100.0%
 fire     |      92|       92| 100.0%
 Average accuracy: 99.8%
 
+Condition: dim light
+Gesture | Frames | Correct | Accuracy
+rock     |      84|       49| 58.3%
+paper    |      86|       64| 74.4%
+scissors |      92|       92| 100.0%
+water    |      82|        5| 6.1%
+fire     |      92|       92| 100.0%
+Average accuracy: 67.8%
+
+Condition: dim light
+Gesture | Frames | Correct | Accuracy
+rock     |      77|       30| 39.0%
+paper    |      93|        0| 0.0%
+scissors |      92|       88| 95.7%
+water    |      88|       88| 100.0%
+fire     |      89|       89| 100.0%
+Average accuracy: 66.9%
+
+Condition: dim light
+Gesture | Frames | Correct | Accuracy
+rock     |      90|       90| 100.0%
+paper    |      92|       92| 100.0%
+scissors |      91|       89| 97.8%
+water    |      94|       94| 100.0%
+fire     |      91|       91| 100.0%
+Average accuracy: 99.6%
+
+Condition: hand far from camera
+Gesture | Frames | Correct | Accuracy
+rock     |      85|       43| 50.6%
+paper    |      92|       92| 100.0%
+scissors |      91|       91| 100.0%
+water    |      92|       92| 100.0%
+fire     |      91|       88| 96.7%
+Average accuracy: 89.5%
+
+Condition: messy background
+Gesture | Frames | Correct | Accuracy
+rock     |      87|       72| 82.8%
+paper    |      91|       91| 100.0%
+scissors |      91|       91| 100.0%
+water    |      93|       93| 100.0%
+fire     |      91|       91| 100.0%
+Average accuracy: 96.6%
+
+Condition: dim light, new timing, messy background, new timing and hand far from camera, new timing
+Gesture | Frames | Correct | Accuracy
+rock     |      92|       92| 100.0%
+paper    |      90|       90| 100.0%
+scissors |      92|       92| 100.0%
+water    |      92|       92| 100.0%
+fire     |      94|       94| 100.0%
+Average accuracy: 100.0%
+
+Condition: bright light, plain wall, new timing
+Gesture | Frames | Correct | Accuracy
+rock     |      90|       90| 100.0%
+paper    |      92|       92| 100.0%
+scissors |      90|       90| 100.0%
+water    |      89|       89| 100.0%
+fire     |      92|       92| 100.0%
+Average accuracy: 100.0%
+

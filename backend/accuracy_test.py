@@ -5,8 +5,9 @@ import cv2
 from vision import GestureReader, draw_hand
 
 MOVES = ["rock", "paper", "scissors", "water", "fire"]
-PREPARE_SECONDS = 3
-SAMPLE_SECONDS = 4
+PREPARE_SECONDS = 5
+SAMPLE_SECONDS = 5
+SETTLE_SECONDS = 1
 
 
 def main():
@@ -40,9 +41,10 @@ def main():
                 text = f"Get ready: {target.upper()} in {int(PREPARE_SECONDS - elapsed) + 1}"
             elif elapsed < PREPARE_SECONDS + SAMPLE_SECONDS:
                 text = f"HOLD {target.upper()}"
-                total += 1
-                if reader.last_raw == target:
-                    correct += 1
+                if elapsed >= PREPARE_SECONDS + SETTLE_SECONDS:
+                    total += 1
+                    if reader.last_raw == target:
+                        correct += 1
             else:
                 break
 
