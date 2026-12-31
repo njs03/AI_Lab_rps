@@ -10,6 +10,7 @@ from .base import (
     get_result,
     propagate_probs,
 )
+from .astar_agent import AStarAgent
 from .bfs_agent import BFSAgent
 from .dfs_agent import DFSAgent
 from .predictor import MovePredictor
@@ -28,4 +29,5 @@ __all__ = [
     "RandomAgent",
     "BFSAgent",
     "DFSAgent",
+    "AStarAgent",
 ]
