@@ -1,0 +1,18 @@
+Condition: bright light, plain wall
+Gesture | Frames | Correct | Accuracy
+rock     |      84|       53| 63.1%
+paper    |      92|       83| 90.2%
+scissors |      90|       90| 100.0%
+water    |      92|       91| 98.9%
+fire     |      94|       70| 74.5%
+Average accuracy: 85.3%
+
+Condition: bright light, plain wall, tight fist
+Gesture | Frames | Correct | Accuracy
+rock     |      92|       92| 100.0%
+paper    |      92|       92| 100.0%
+scissors |      93|       92| 98.9%
+water    |      90|       90| 100.0%
+fire     |      92|       92| 100.0%
+Average accuracy: 99.8%
+
