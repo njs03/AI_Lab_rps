@@ -6,3 +6,4 @@ backend/models/*.task
 node_modules/
 dist/
 .env
+venv
